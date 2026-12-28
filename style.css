@@ -63,6 +63,12 @@ nav a:hover{color:var(--text);text-decoration:none;border-color:var(--accent)}
 .chips li{font-size:.8125rem;background:var(--bg);border:1px solid var(--border);color:var(--muted);padding:3px 10px;border-radius:999px}
 .more{margin-top:auto;font-weight:600;font-size:.9375rem;color:var(--accent)}
 
+/* Projeto em destaque */
+.featured{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.featured:hover{background:var(--surface)}
+.featured .shot img{display:block;width:100%;height:auto;border-radius:var(--radius)}
+.featured .links{display:flex;flex-wrap:wrap;gap:24px;margin:0;font-weight:600}
+
 /* Sobre */
 .about > div{max-width:760px}
 .about p{color:var(--muted);margin-bottom:16px;max-width:68ch}
@@ -97,3 +103,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* Celular */
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:760px){.featured{grid-template-columns:1fr}}
+@media (max-width:900px){
+  header.top,header.top .wrap{height:auto}
+  header.top{position:static}
+  header.top .wrap{flex-direction:column;padding-top:12px;padding-bottom:12px;gap:8px}
+  nav ul{flex-wrap:wrap;justify-content:center;gap:4px 20px}
+  .tools{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .hero-grid,.grid{grid-template-columns:minmax(0,1fr)}
+  .avatar{width:100%;max-width:288px}
+  .contact li{overflow-wrap:anywhere}
+}
