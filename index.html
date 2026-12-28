@@ -66,18 +66,17 @@
   <div class="wrap">
     <p class="eyebrow">Trabalhos de Ciência de Dados</p>
     <h2>Projetos em Destaque</h2>
-    <div class="grid">
-      <article class="card featured">
-        <a class="shot" href="https://rotatividade-funcionarios-matheusvlribeiro.streamlit.app/" target="_blank" rel="noopener"><img src="assets/rotatividade.png" width="1310" height="858" loading="lazy" alt="Aplicação mostrando o risco de saída de cada funcionário"></a>
-        <div>
-          <span class="tag-area">Classificação · Rotatividade de funcionários</span>
-          <h3>Quem pode sair da empresa?</h3>
-          <p>Modelo que aponta quem tem risco de sair, para o RH agir antes. No teste, identifica 80% das saídas; sem os registros suspeitos da base, 64%, com retorno estimado de 40% sobre o custo das ações.</p>
-          <ul class="chips"><li>Python</li><li>XGBoost</li><li>Optuna</li><li>Streamlit</li></ul>
-          <p class="links"><a href="https://rotatividade-funcionarios-matheusvlribeiro.streamlit.app/" target="_blank" rel="noopener">Testar a aplicação →</a><a href="https://github.com/matheusvlribeiro/rotatividade-funcionarios" target="_blank" rel="noopener">Ver projeto →</a></p>
-        </div>
-      </article>
+    <div class="grid projects">
+      <a class="card" href="https://github.com/matheusvlribeiro/rotatividade-funcionarios" target="_blank" rel="noopener">
+        <img class="cover" src="assets/rotatividade.svg" width="640" height="360" alt="Ilustração de uma equipe com uma pessoa em risco de saída">
+        <span class="tag-area">Classificação · Rotatividade</span>
+        <h3>Rotatividade de funcionários</h3>
+        <p>Modelo que aponta quem tem risco de sair, para o RH agir antes. Identifica 64% das saídas no cenário realista (80% na base completa).</p>
+        <ul class="chips"><li>Python</li><li>XGBoost</li><li>Streamlit</li></ul>
+        <span class="more">Ver projeto →</span>
+      </a>
       <a class="card" href="https://github.com/matheusvlribeiro/health-insurance-cross-sell" target="_blank" rel="noopener">
+        <img class="cover" src="assets/venda-cruzada.svg" width="640" height="360" alt="Ilustração de seguro de saúde e carro">
         <span class="tag-area">Classificação · Propensão de compra</span>
         <h3>Venda cruzada de seguro de saúde</h3>
         <p>Modelo que ordena clientes pela chance de comprar um seguro adicional, para priorizar a equipe de vendas. Contatando 25% da base, captura 67,5% dos compradores, 2,7 vezes mais que um contato aleatório.</p>
@@ -85,6 +84,7 @@
         <span class="more">Ver projeto →</span>
       </a>
       <a class="card" href="https://github.com/matheusvlribeiro/ensaio-machine-learning" target="_blank" rel="noopener">
+        <img class="cover" src="assets/ensaio-ml.svg" width="640" height="360" alt="Ilustração de grupos de pontos e curva ajustada">
         <span class="tag-area">Classificação · Regressão · Clusterização</span>
         <h3>Ensaio de algoritmos de Machine Learning</h3>
         <p>Estudo de como os parâmetros de controle de overfitting e underfitting mudam o desempenho de algoritmos de classificação, regressão e clusterização, avaliados com várias métricas. Os modelos baseados em árvores tiveram o melhor desempenho.</p>
